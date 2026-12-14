@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-13T20:18:03.603Z",
+  "updatedAt": "2026-12-14T09:08:09.811Z",
   "totals": {
-    "playing": 5,
-    "visits": 9488300
+    "playing": 1,
+    "visits": 9488455
   },
   "games": {
     "enter-brainrot": {
@@ -14,7 +14,7 @@
     },
     "youtube-roblox-museum": {
       "playing": 0,
-      "visits": 1940511,
+      "visits": 1940520,
       "name": "YouTube's Roblox Museum",
       "placeId": 87445296052708,
       "universeId": 7899514634
@@ -34,15 +34,15 @@
       "universeId": 8554977584
     },
     "kingdom-of-magic-tycoon": {
-      "playing": 5,
-      "visits": 5857426,
+      "playing": 1,
+      "visits": 5857570,
       "name": "Kingdom of Magic Tycoon [ALPHA]",
       "placeId": 18608175830,
       "universeId": 6305332511
     },
     "conveyor-fall-tower": {
       "playing": 0,
-      "visits": 124203,
+      "visits": 124204,
       "name": "Conveyor Fall Tower",
       "placeId": 126203415838533,
       "universeId": 9733834837
@@ -63,7 +63,7 @@
     },
     "zombie-harvest": {
       "playing": 0,
-      "visits": 8669,
+      "visits": 8670,
       "name": "Zombie Harvest",
       "placeId": 124451374628516,
       "universeId": 10427320234
