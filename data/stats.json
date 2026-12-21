@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-20T22:46:06.388Z",
+  "updatedAt": "2026-12-21T02:36:28.303Z",
   "totals": {
-    "playing": 1,
-    "visits": 9490408
+    "playing": 3,
+    "visits": 9490439
   },
   "games": {
     "enter-brainrot": {
@@ -34,8 +34,8 @@
       "universeId": 8554977584
     },
     "kingdom-of-magic-tycoon": {
-      "playing": 1,
-      "visits": 5859330,
+      "playing": 3,
+      "visits": 5859361,
       "name": "Kingdom of Magic Tycoon [ALPHA]",
       "placeId": 18608175830,
       "universeId": 6305332511
