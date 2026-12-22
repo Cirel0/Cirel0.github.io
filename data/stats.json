@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-22T17:11:43.825Z",
+  "updatedAt": "2026-12-22T22:24:50.533Z",
   "totals": {
-    "playing": 2,
-    "visits": 9490869
+    "playing": 3,
+    "visits": 9490942
   },
   "games": {
     "enter-brainrot": {
@@ -14,7 +14,7 @@
     },
     "youtube-roblox-museum": {
       "playing": 0,
-      "visits": 1940721,
+      "visits": 1940723,
       "name": "YouTube's Roblox Museum",
       "placeId": 87445296052708,
       "universeId": 7899514634
@@ -34,8 +34,8 @@
       "universeId": 8554977584
     },
     "kingdom-of-magic-tycoon": {
-      "playing": 2,
-      "visits": 5859749,
+      "playing": 3,
+      "visits": 5859820,
       "name": "Kingdom of Magic Tycoon [ALPHA]",
       "placeId": 18608175830,
       "universeId": 6305332511
