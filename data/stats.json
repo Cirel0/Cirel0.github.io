@@ -1,41 +1,41 @@
 {
-  "updatedAt": "2026-12-30T23:59:01.284Z",
+  "updatedAt": "2026-12-31T07:15:25.195Z",
   "totals": {
-    "playing": 1,
-    "visits": 9493512
+    "playing": 0,
+    "visits": 9493573
   },
   "games": {
     "enter-brainrot": {
       "playing": 0,
-      "visits": 122164,
+      "visits": 122165,
       "name": "Enter Brainrot",
       "placeId": 129954432457499,
       "universeId": 8808386032
     },
     "youtube-roblox-museum": {
       "playing": 0,
-      "visits": 1940917,
+      "visits": 1940922,
       "name": "YouTube's Roblox Museum",
       "placeId": 87445296052708,
       "universeId": 7899514634
     },
     "pirate-bridge-battles": {
       "playing": 0,
-      "visits": 95294,
+      "visits": 95295,
       "name": "Pirate Bridge Battles!",
       "placeId": 92586670057709,
       "universeId": 8575258327
     },
     "grow-a-slime": {
       "playing": 0,
-      "visits": 30999,
+      "visits": 31000,
       "name": "Grow a Slime",
       "placeId": 83866907126369,
       "universeId": 8554977584
     },
     "kingdom-of-magic-tycoon": {
-      "playing": 1,
-      "visits": 5862159,
+      "playing": 0,
+      "visits": 5862212,
       "name": "Kingdom of Magic Tycoon [ALPHA]",
       "placeId": 18608175830,
       "universeId": 6305332511
