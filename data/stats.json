@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2027-01-01T11:47:01.430Z",
+  "updatedAt": "2027-01-01T20:26:13.658Z",
   "totals": {
-    "playing": 0,
-    "visits": 9493861
+    "playing": 2,
+    "visits": 9493973
   },
   "games": {
     "enter-brainrot": {
       "playing": 0,
-      "visits": 122165,
+      "visits": 122166,
       "name": "Enter Brainrot",
       "placeId": 129954432457499,
       "universeId": 8808386032
     },
     "youtube-roblox-museum": {
       "playing": 0,
-      "visits": 1940949,
+      "visits": 1940964,
       "name": "YouTube's Roblox Museum",
       "placeId": 87445296052708,
       "universeId": 7899514634
@@ -34,8 +34,8 @@
       "universeId": 8554977584
     },
     "kingdom-of-magic-tycoon": {
-      "playing": 0,
-      "visits": 5862469,
+      "playing": 2,
+      "visits": 5862561,
       "name": "Kingdom of Magic Tycoon [ALPHA]",
       "placeId": 18608175830,
       "universeId": 6305332511
@@ -49,7 +49,7 @@
     },
     "climb-67-slap-tower": {
       "playing": 0,
-      "visits": 1073391,
+      "visits": 1073395,
       "name": "Climb 67 Slap Tower",
       "placeId": 96639401941432,
       "universeId": 9224479873
