@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2027-01-02T08:29:08.169Z",
+  "updatedAt": "2027-01-02T15:47:12.495Z",
   "totals": {
-    "playing": 3,
-    "visits": 9494095
+    "playing": 5,
+    "visits": 9494181
   },
   "games": {
     "enter-brainrot": {
@@ -14,14 +14,14 @@
     },
     "youtube-roblox-museum": {
       "playing": 0,
-      "visits": 1940973,
+      "visits": 1940979,
       "name": "YouTube's Roblox Museum",
       "placeId": 87445296052708,
       "universeId": 7899514634
     },
     "pirate-bridge-battles": {
       "playing": 0,
-      "visits": 95295,
+      "visits": 95296,
       "name": "Pirate Bridge Battles!",
       "placeId": 92586670057709,
       "universeId": 8575258327
@@ -34,8 +34,8 @@
       "universeId": 8554977584
     },
     "kingdom-of-magic-tycoon": {
-      "playing": 3,
-      "visits": 5862672,
+      "playing": 5,
+      "visits": 5862751,
       "name": "Kingdom of Magic Tycoon [ALPHA]",
       "placeId": 18608175830,
       "universeId": 6305332511
